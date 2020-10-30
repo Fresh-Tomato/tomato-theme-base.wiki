@@ -14,7 +14,7 @@ This will result in better and more regular updates to your favourite theme.
 
 ### How to Contribute
 
-You want to jump straight in and make some changes, here's how:
+You can now jump straight in and make changes, here's how:
 
 https://github.com/Fresh-Tomato/tomato-theme-base/wiki/How-To-Contribute
 
