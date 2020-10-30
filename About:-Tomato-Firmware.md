@@ -2,7 +2,7 @@
 * Tomato Firmware is a custom firmware for SOHO routers with Broadcam-based chips
 * It has a Linux-based kernel and was originally released by Jonathan Zarate in 2006 
 * Some notable mods include: TomatoUSB, Shibby, and Toastman (Full list here: https://wiki.freshtomato.org/doku.php/credits)
-* However, the only active mod in development is called Fresh Tomato (https://freshtomato.org)
+* The only active mod in development though is Fresh Tomato (https://freshtomato.org)
 
 ## Links
 
