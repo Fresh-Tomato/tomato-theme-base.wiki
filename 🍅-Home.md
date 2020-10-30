@@ -1,4 +1,4 @@
-# Welcome to the Tomato Theme Base (TTB) wiki!
+# Welcome to the 🍅 Tomato Theme Base (TTB) wiki!
 
 Tomato Theme Base is a repository of themes for your Tomato-based firmware router.
 
