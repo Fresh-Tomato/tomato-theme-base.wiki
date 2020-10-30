@@ -6,7 +6,7 @@ Tomato Theme Base is a repository of themes for your Tomato-based firmware route
 
 Currently all archives are hosted here: https://tomatothemebase.eu
 
-They will continue to be hosted there, but we have moved their sources to here, on github.
+They will continue to be hosted there, but we have moved their sources here, on github.
 
 The reason for this is simple. When someone makes a fix, everybody gets the fix.
 
