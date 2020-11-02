@@ -1,9 +1,10 @@
-We will work off the forking model (over the branching model): https://guides.github.com/activities/forking/
+We will work off the forking model: https://guides.github.com/activities/forking/
 
 ### Step 1: Fork it
 
 * Fork base repo (https://github.com/Fresh-Tomato/tomato-theme-base) to your user space (eg. github.com/<username\>/tomato-theme-base)
 * Clone repo from your user space to your local space (ie. computer)
+* This step only needs to be done once
 
 ### Step 2: Change It
 
@@ -26,3 +27,9 @@ We will work off the forking model (over the branching model): https://guides.gi
 * The merge process will kick off a process that will zip up all the themes and push it to a web server
 * Yes, you no longer have to zip the themes up yourself anymore! :)
 * From here, the zip files will be manually uploaded to https://tomatothemebase.eu
+
+### Step 5: Use It
+
+* Point your router's theme URL to: https://tomatothemebase.eu/wp-content/uploads (as per usual)
+* Choose your new/updated theme
+* Voila!
