@@ -5,13 +5,13 @@ We will work off the forking model (over the branching model): https://guides.gi
 * Fork base repo (https://github.com/Fresh-Tomato/tomato-theme-base) to your user space (eg. github.com/<username\>/tomato-theme-base)
 * Clone repo from your user space to your local space (ie. computer)
 
-### Step 2: Make changes
+### Step 2: Change It
 
 * Make changes to your theme
 * Commit changes in your local space
 * Push changes to your user space
 
-### Step 3: Create Pull Request
+### Step 3: Pull It
 
 * Create a Pull Request (PR) from your user space (github.com/<username\>/tomato-theme-base/pulls)
 * Select your branch (default: `main`) on the right hand side
@@ -19,7 +19,7 @@ We will work off the forking model (over the branching model): https://guides.gi
 * Select `update/theme` from drop-down as the destination branch you would like to merge into
 * Continue by clicking "Create Pull Request"
 
-### Step 4: Merge
+### Step 4: Merge It
 
 * The admins will get a notification
 * After it has been reviewed, it will be merged in
