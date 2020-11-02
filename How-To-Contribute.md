@@ -1,5 +1,4 @@
-Identify the type of contribution: 
-Also check: https://github.com/Fresh-Tomato/tomato-theme-base/wiki/Type-of-contributions
+Identify the type of contribution: https://github.com/Fresh-Tomato/tomato-theme-base/wiki/Type-of-contributions
 
 We will work off the forking model: https://guides.github.com/activities/forking/
 
