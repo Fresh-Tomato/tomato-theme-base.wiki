@@ -1,4 +1,6 @@
-There's a red thin line in what can be modified as part of being an open source project and the right of the original creaor on the theme. We've identified three possible scenarios:
+How a theme is named depends on what type of changes you make.
+
+There's a red thin line in what can be modified as part of being an open source project and the right of the original creator on the theme. We've identified three possible scenarios:
 
 * **minor modification**: this is a modification to an existing theme, potentially a bugfix or something that would increase the compatibility without substantial layout change. In this case create a pull request against the original theme.
 
