@@ -25,15 +25,15 @@ Create a branch for your development
 * Make changes to your theme
 * See here on how to name your theme: [Theme Naming Convention](../Theme-Naming-Convention)
 * Commit changes in your local space
-
-    `git add themes`
-    `git commit -m "New theme: theme_A1"`
-
+```
+git add themes
+git commit -m "New theme: theme_A1
+```
 * Sync with upstream
-
-    `git fetch upstream`
-    `git merge upstream/main`
-
+```
+git fetch upstream
+git merge upstream/main
+```
 * Push changes to your user space
 
     `git push origin`
